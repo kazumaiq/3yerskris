@@ -1,0 +1,135 @@
+<!doctype html>
+<html lang="ru">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover" />
+    <meta name="theme-color" content="#09090b" />
+    <meta name="apple-mobile-web-app-capable" content="yes" />
+    <title>Для любимой ❤️</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link href="https://fonts.googleapis.com/css2?family=DM+Mono:wght@400;500&family=Manrope:wght@400;500;600;700;800&family=Playfair+Display:ital,wght@0,500;0,600;1,500;1,600&display=swap" rel="stylesheet" />
+    <link rel="stylesheet" href="styles.css" />
+  </head>
+  <body>
+    <svg class="clip-defs" aria-hidden="true" focusable="false"><defs><clipPath id="heartClip" clipPathUnits="objectBoundingBox"><path d="M .5,.94 C .42,.86,.07,.65,.07,.37 C .07,.17,.2,.06,.35,.06 C .44,.06,.49,.12,.5,.2 C .51,.12,.56,.06,.65,.06 C .8,.06,.93,.17,.93,.37 C .93,.65,.58,.86,.5,.94 Z" /></clipPath></defs></svg>
+    <div class="grain" aria-hidden="true"></div>
+    <div class="cursor-glow" aria-hidden="true"></div>
+    <div class="loader" id="loader">
+      <div class="loader__heart">♥</div>
+      <p>Для самой любимой девушки.</p>
+      <span class="loader__date">22 июля</span>
+      <strong>3 года вместе</strong>
+    </div>
+
+    <button class="sound-toggle" id="soundToggle" type="button" aria-label="Включить музыку">
+      <span class="sound-toggle__icon">♪</span><span>Включить музыку <b>♥</b></span>
+    </button>
+    <audio id="music" loop preload="none"><source src="assets/music/our-song.mp3" type="audio/mpeg" /></audio>
+    <div class="story-progress" aria-hidden="true"><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span><span></span></div>
+
+    <main id="story">
+      <section class="scene intro">
+        <div class="orb orb--pink"></div><div class="orb orb--violet"></div>
+        <p class="eyebrow reveal">22 · 07 · навсегда</p>
+        <h1 class="display reveal">Привет,<br /><em>Кристина</em> <span class="heart-inline">♥</span></h1>
+        <p class="lede reveal">Сегодня не просто дата в календаре.<br />Сегодня — наша маленькая вечность.</p>
+        <p class="intro__gift reveal">Так как у тебя парень-программист,<br />я сделал для тебя интересный подарок.</p>
+        <div class="scroll-hint reveal"><span></span> листай медленно</div>
+      </section>
+
+      <section class="scene years">
+        <p class="eyebrow reveal">наша история в цифрах</p>
+        <div class="years__number reveal">3</div>
+        <h2 class="years__title reveal">Years<br /><em>Together.</em></h2>
+        <p class="years__note reveal">1095 дней, в которых<br />было так много тебя.</p>
+      </section>
+
+      <section class="scene heartbeat">
+        <div class="heart-field" id="heartField" aria-label="Сердце из частиц"><div class="heart-field__halo"></div><div class="heart-field__orbit heart-field__orbit--one"></div><div class="heart-field__orbit heart-field__orbit--two"></div><div class="heart-field__core">♥</div></div>
+        <p class="eyebrow reveal">и с каждым годом</p>
+        <h2 class="statement reveal">моё сердце<br /><em>выбирает тебя</em><br />снова.</h2>
+      </section>
+
+      <section class="scene memories">
+        <p class="eyebrow reveal">кадры нашей жизни</p>
+        <h2 class="statement reveal">Моменты,<br />к которым хочется<br /><em>возвращаться.</em></h2>
+        <div class="photo-cloud" id="photoCloud" aria-label="Наши фотографии"></div>
+        <button class="memory-open reveal" id="memoryOpen" type="button">Открой наши воспоминания <span>↗</span></button>
+      </section>
+
+      <section class="scene gratitude">
+        <div class="light-line"></div>
+        <p class="thanks reveal">Спасибо тебе.</p>
+        <p class="thanks reveal">Спасибо за эти три<br />невероятных года.</p>
+        <p class="thanks reveal">За все моменты.</p>
+        <p class="thanks reveal">За поддержку.<br />За заботу.<br />За улыбки.</p>
+        <p class="thanks reveal">За объятия.<br />За терпение.</p>
+        <p class="thanks thanks--last reveal">За то, что<br /><em>остаёшься рядом.</em></p>
+      </section>
+
+      <section class="scene quote-scene">
+        <p class="quote-mark reveal">“</p>
+        <blockquote class="reveal">Любовь — это когда<br />дом находится<br /><em>в другом человеке.</em></blockquote>
+        <p class="quote-author reveal">и мой дом — ты, Кристина</p>
+      </section>
+
+      <section class="scene honest">
+        <p class="eyebrow reveal">честно, от сердца</p>
+        <div class="honest__copy">
+          <p class="reveal">Я знаю…</p>
+          <p class="reveal">Иногда я ошибаюсь.</p>
+          <p class="reveal">Иногда причиняю боль.</p>
+          <p class="reveal">Иногда поступаю неправильно.</p>
+          <p class="reveal">Но я правда хочу<br /><em>стать лучше.</em></p>
+          <p class="reveal">И я обязательно исправлюсь.</p>
+          <p class="reveal">Потому что ты для меня<br />намного важнее<br /><em>всего остального.</em></p>
+        </div>
+      </section>
+
+      <section class="scene gallery-scene">
+        <div class="particles" id="particles" aria-hidden="true"></div>
+        <div class="gallery-photo gallery-photo--one photo-frame reveal"><img src="assets/photos/01.jpg" alt="Наш счастливый момент" /></div>
+        <div class="gallery-photo gallery-photo--two photo-frame reveal"><img src="assets/photos/02.jpg" alt="Наш совместный момент" /></div>
+        <p class="gallery-caption reveal">ты делаешь<br />обычные дни<br /><em>особенными.</em></p>
+      </section>
+
+      <section class="scene love-note">
+        <div class="orb orb--warm"></div>
+        <p class="love-note__line reveal">Я люблю тебя.</p>
+        <p class="love-note__line reveal"><em>Очень сильно.</em></p>
+        <p class="love-note__line reveal">Ты — моя жизнь.<br />Моя мотивация.</p>
+        <p class="love-note__line reveal">И буду любить дальше.</p>
+        <p class="love-note__line love-note__small reveal">Спасибо, что ты есть.</p>
+      </section>
+
+      <section class="scene finale" id="finale">
+        <p class="eyebrow reveal">22 июля · наша дата</p>
+        <h2 class="finale__title reveal">С годовщиной <span>♥</span></h2>
+        <p class="finale__date reveal">3 года вместе</p>
+        <p class="finale__english reveal">I love you.</p>
+        <p class="finale__forever reveal">Навсегда.</p>
+        <button class="final-heart reveal" id="finalHeart" aria-label="Открыть сердце">♥</button>
+        <button class="again reveal" id="again" type="button">Нажми ещё раз <span>♥</span></button>
+        <button class="return-top reveal" id="returnTop" type="button">В начало нашей истории <span>↑</span></button>
+      </section>
+
+      <section class="last-frame" id="lastFrame" aria-hidden="true">
+        <img src="assets/photos/final.jpg" alt="Мы вместе" />
+        <div class="last-frame__veil"></div>
+        <p>И если бы мне снова пришлось прожить эти 3 года —<br /><em>я бы снова выбрал тебя.</em></p>
+        <button class="last-frame__return" id="lastFrameReturn" type="button">Вернуться к началу <span>↑</span></button>
+      </section>
+    </main>
+    <section class="memory-viewer" id="memoryViewer" aria-hidden="true" aria-label="Просмотр фотографий">
+      <button class="memory-viewer__close" id="memoryClose" type="button" aria-label="Закрыть просмотр">×</button>
+      <p class="memory-viewer__count"><span id="memoryCurrent">01</span> / 33</p>
+      <button class="memory-viewer__previous" id="memoryPrevious" type="button" aria-label="Предыдущее фото">‹</button>
+      <figure class="memory-viewer__photo" id="memoryPhoto"><img src="assets/photos/01.jpg" alt="Наше воспоминание 1" /></figure>
+      <button class="memory-viewer__next" id="memoryNext" type="button" aria-label="Следующее фото">›</button>
+      <p class="memory-viewer__hint">свайпай или нажимай по краям</p>
+      <div class="memory-viewer__progress"><i id="memoryProgress"></i></div>
+    </section>
+    <script src="script.js"></script>
+  </body>
+</html>
